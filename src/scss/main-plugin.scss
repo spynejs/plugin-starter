@@ -1,0 +1,52 @@
+// Plugin styles — bundled with the /lib build.
+
+.spyne-notify-container {
+  position: fixed;
+  z-index: 9999;
+  // The plugin wrapper el is pointer-events: none (plugins float above the
+  // app); the plugin's own UI must re-enable hit-testing or nothing clicks.
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 340px;
+
+  &--bottom-right { bottom: 16px; right: 16px; }
+  &--bottom-left  { bottom: 16px; left: 16px; }
+  &--top-right    { top: 16px; right: 16px; }
+  &--top-left     { top: 16px; left: 16px; }
+}
+
+.spyne-notify-item {
+  display: flex;
+  align-items: stretch;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  color: #fff;
+  background: #2c3e50;
+  overflow: hidden;
+
+  &--info    { background: #2c3e50; }
+  &--success { background: #1e7a46; }
+  &--error   { background: #a83232; }
+
+  &__body {
+    flex: 1;
+    padding: 12px 14px;
+    background: none;
+    border: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  &__close {
+    padding: 0 12px;
+    background: rgba(0, 0, 0, 0.15);
+    border: none;
+    color: inherit;
+    font-size: 18px;
+    cursor: pointer;
+  }
+}

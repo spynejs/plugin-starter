@@ -1,0 +1,54 @@
+{
+  "name": "@spynejs/plugin-starter",
+  "version": "0.1.0",
+  "description": "SpyneJS plugin template — a working notification stub plugin, dev demo shell, and /lib packaging. Clone it, rename it, and an agent (or you) customizes it into a real plugin.",
+  "main": "lib/spyne-notify-plugin.min.js",
+  "module": "lib/spyne-notify-plugin.min.js",
+  "files": [
+    "lib/"
+  ],
+  "keywords": [
+    "spynejs",
+    "plugin",
+    "template"
+  ],
+  "scripts": {
+    "start": "webpack serve --open --mode development --env dev",
+    "build": "webpack --mode production --env build",
+    "build:verbose": "webpack --mode production --stats verbose --progress",
+    "eslint-fix": "eslint --fix 'src/app/**'",
+    "test": "echo \"No test suite defined\" && exit 0"
+  },
+  "peerDependencies": {
+    "spyne": ">=0.21.0 <1.0.0"
+  },
+  "devDependencies": {
+    "css-loader": "^7.1.2",
+    "eslint": "^8.50.0",
+    "eslint-config-semistandard": "^17.0.0",
+    "eslint-config-standard": "^17.1.0",
+    "eslint-plugin-import": "^2.31.0",
+    "eslint-webpack-plugin": "^4.2.0",
+    "html-loader": "^5.1.0",
+    "html-webpack-plugin": "^5.6.4",
+    "mini-css-extract-plugin": "^2.9.4",
+    "sass": "^1.93.2",
+    "sass-loader": "^16.0.5",
+    "spyne": "^0.26.6",
+    "spyne-plugin-console": "^0.5.6",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.101.3",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/spynejs/plugin-starter.git"
+  },
+  "homepage": "https://spynejs.com",
+  "author": "Frank Batista <frank@spynejs.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@spynejs/kb": "^0.1.0"
+  }
+}

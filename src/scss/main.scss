@@ -1,0 +1,54 @@
+// Demo shell styles — development only, never packaged to /lib.
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #1a1a1a;
+  background: #fafafa;
+}
+
+#demo-app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.demo-panel {
+  &__controls {
+    display: flex;
+    gap: 0.75rem;
+    margin: 1rem 0;
+  }
+
+  &__btn {
+    padding: 0.5rem 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #fff;
+    font: inherit;
+    cursor: pointer;
+
+    &:hover { background: #f0f0f0; }
+  }
+
+  &__hint {
+    color: #666;
+    font-size: 0.85rem;
+  }
+
+  &__log {
+    list-style: none;
+    padding: 0.75rem;
+    margin: 0;
+    min-height: 8rem;
+    max-height: 16rem;
+    overflow-y: auto;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    background: #fff;
+    font-family: ui-monospace, monospace;
+    font-size: 0.8rem;
+
+    li { padding: 2px 0; border-bottom: 1px solid #f3f3f3; }
+  }
+}
