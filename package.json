@@ -49,6 +49,6 @@
   "author": "Frank Batista <frank@spynejs.com>",
   "license": "MIT",
   "dependencies": {
-    "@spynejs/kb": "^0.1.0"
+    "@spynejs/grammar": "^0.3.0"
   }
 }

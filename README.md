@@ -29,7 +29,7 @@ Packages the plugin module (only — never the demo shell) to `lib/` as a UMD li
 
 The template becomes a real plugin by a rename-and-rewire pass across a fixed set of locations that must change together. That set, and the extension pattern for growing the plugin's channel vocabulary, live in **AGENTS.md** — written for an AI agent to execute directly. Point your agent at it, or follow it yourself.
 
-The SpyneJS knowledge an agent needs ships with this template as the `@spynejs/kb` dependency — nothing to configure.
+The SpyneJS Grammar an agent needs ships with this template as the `@spynejs/grammar` dependency — nothing to configure.
 
 ## License
 

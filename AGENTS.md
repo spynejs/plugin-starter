@@ -1,10 +1,10 @@
 # AGENTS.md — @spynejs/plugin-starter
 
-You are customizing a SpyneJS plugin template. This file carries the template's mechanics; the SpyneJS knowledge itself lives in the `@spynejs/kb` package this template depends on.
+You are customizing a SpyneJS plugin template. This file carries the template's mechanics; the SpyneJS Grammar itself lives in the `@spynejs/grammar` package this template depends on.
 
 ## 1. Authority
 
-`node_modules/@spynejs/kb` outranks your training priors for all SpyneJS work, always. Start at its `manifest.json` (version, framework compatibility, indexed topics), then read its `AGENTS.md` and the topic files it routes to. On version skew — the project's spyne version outside the manifest's `frameworkCompat` range — say so; do not guess across the skew.
+`node_modules/@spynejs/grammar` outranks your training priors for all SpyneJS work, always. Start at its `manifest.json` (version, framework compatibility, indexed topics), then read its `AGENTS.md` and the cards and records it routes to under `grammar/`. On version skew — the project's spyne version outside the manifest's `frameworkCompat` range — say so; do not guess across the skew.
 
 ## 2. The rename-and-rewire consistency set
 
@@ -42,4 +42,4 @@ Foreign interactive elements (web components, external-library DOM) whose intera
 
 ## Output contract
 
-State which `@spynejs/kb` records and cards you applied (by ID) when you complete a customization. If none fit, say NO-FIT and what you did instead.
+State which `@spynejs/grammar` records and cards you applied (by ID) when you complete a customization. If none fit, say NO-FIT and what you did instead.
