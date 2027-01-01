@@ -34,7 +34,7 @@
     "mini-css-extract-plugin": "^2.9.4",
     "sass": "^1.93.2",
     "sass-loader": "^16.0.5",
-    "spyne": "^0.28.0",
+    "spyne": "^0.28.1",
     "spyne-plugin-console": "^0.5.6",
     "style-loader": "^4.0.0",
     "webpack": "^5.101.3",
